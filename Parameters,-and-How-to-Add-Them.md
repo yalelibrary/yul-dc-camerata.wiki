@@ -9,3 +9,12 @@ Knowing all of this, to add a variable, edit the environment section of the file
 Having modified the configuration, re-installed camerata, and having deployed, one can verify that the variable has indeed been set by examining the ECS management interface in the AWS console, which displays all the environment variables that have been set for a particular cluster.
 
 ## Make *sure* you run rake install in the camerata repository after modifying any templates! Running camaerata commands will use whatever version of camerata you have installed in your gem environment, not whatever you have modified in a local repository.
+
+
+Here is a checklist:
+
+* modify the template file
+* re-install camerata
+* possibly modify your local environment if using indirect values
+* deploy
+* verify the variable appears in the ECS management console

@@ -10,10 +10,14 @@ Having modified the configuration, re-installed camerata, and having deployed, o
 
 ## Make *sure* you run rake install in the camerata repository after modifying any templates! Running camaerata commands will use whatever version of camerata you have installed in your gem environment, not whatever you have modified in a local repository.
 
+## Parameter Store Values
+Variables coming from the parameter store need to be added to the array in `cluster.rb`.
+Add the parameter to the parameter store for the correct environments.
 
 Here is a checklist:
 
 * modify the template file
+* if using the parameter store, add parameter store values and add to `cluster.rb`
 * re-install camerata
 * possibly modify your local environment if using indirect values
 * deploy
